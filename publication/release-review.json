@@ -1,0 +1,23 @@
+{
+  "work": "Learning Support Navigator",
+  "repository": "https://github.com/EduLinked-coder/learning-support-navigator",
+  "source_commit": "8a28735e335728360ecbb5a003787f259f68efd8",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Repository guide",
+      "path": "README.md"
+    },
+    {
+      "label": "Contribution and accessibility guidance",
+      "path": "CONTRIBUTING.md"
+    },
+    {
+      "label": "Public repository contract",
+      "path": ".repository/repo.json"
+    }
+  ],
+  "rights_scope": "Confirm repository-level citation credit and an explicit, scoped licence with the source owner before packaging.",
+  "release_conditions": "Use the existing source-qualified approval process for any new public material. Confirm credited authors and the applicable terms before creating release metadata."
+}
